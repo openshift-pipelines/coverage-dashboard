@@ -1,5 +1,5 @@
 {
-  "run_url": "https://github.com/openshift-pipelines/coverage-dashboard/actions/runs/47014317020",
+  "run_url": "https://github.com/openshift-pipelines/coverage-dashboard/actions/runs/47263081382",
   "data": [
     {
       "repo": "openshift-pipelines/pipelines-as-code",
@@ -18,7 +18,7 @@
     },
     {
       "repo": "tektoncd/operator",
-      "coverage": 49.6,
+      "coverage": 50.0,
       "status": "ok"
     },
     {
