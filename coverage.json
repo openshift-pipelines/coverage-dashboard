@@ -1,9 +1,9 @@
 {
-  "run_url": "https://github.com/openshift-pipelines/coverage-dashboard/actions/runs/49666591750",
+  "run_url": "https://github.com/openshift-pipelines/coverage-dashboard/actions/runs/49814164511",
   "data": [
     {
       "repo": "openshift-pipelines/pipelines-as-code",
-      "coverage": 89.3,
+      "coverage": 89.2,
       "status": "ok"
     },
     {
